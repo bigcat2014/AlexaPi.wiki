@@ -40,7 +40,7 @@ First you need to obtain a set of credentials from Amazon to use the Alexa Voice
 4. Clone this repo
     
     ```
-    sudo git clone https://github.com/alexa-pi/AlexaPi.git
+    sudo git clone https://github.com/bigcat2014/AlexaPi.git
     ```
     
     NOTE: You can also clone the repository to any other directory (and lose the `sudo` here, if you have permission to write to that directory), but you won't be able to run AlexaPi on boot with our init scripts. It is therefore recommended for advanced users (who know what they're doing) only.     
